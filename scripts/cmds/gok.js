@@ -4,11 +4,11 @@ const path = require("path");
 
 module.exports = {
 	config: {
-		name: "acs",
+		name: "gok",
 		version: "1.0",
-		author: "Gok",
+		author: "𝐒𝐈𝐘𝐀𝐌-𝐇𝐀𝐒𝐀𝐍",
 		countDown: 5,
-		role: 2,
+		role: 0,
 		shortDescription: "sarcasm",
 		longDescription: "Responds with random media when someone says 'acs",
 		category: "reply",
@@ -40,7 +40,7 @@ module.exports = {
 				fs.writeFileSync(filePath, Buffer.from(response.data));
 
 				await message.reply({
-					body: "🎭𝐀𝐓𝐓𝐀𝐂𝐊-𝐂𝐘𝐁𝐄𝐑-𝐒𝐄𝐂𝐔𝐑𝐈𝐓𝐘",
+					body: "👑 𝐒𝐈𝐘𝐀𝐌-𝐇𝐀𝐒𝐀𝐍 👑",
 					attachment: fs.createReadStream(filePath)
 				});
 			} catch (err) {
